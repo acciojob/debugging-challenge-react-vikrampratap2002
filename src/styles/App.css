@@ -1,12 +1,16 @@
+
 h1 {
     color: #27aedb;
     text-align: center;
-    }
-    
+}
 
-button{
+button {
+    display: block;
+    margin: 20px auto;
     color: #27aedb;
     text-align: center;
-    justify-content: center;
-    align-items: center;
+    padding: 10px 20px;
+    border: 1px solid #27aedb;
+    border-radius: 5px;
+    cursor: pointer;
 }
